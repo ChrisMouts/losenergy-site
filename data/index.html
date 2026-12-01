@@ -124,6 +124,7 @@
           </table>
         </div>
         <p class="fine" style="margin-top:16px">The first line of each figure is the part scored: for PNE, Solaria and 7C Solarparken, the third quarter. 9M is the nine months to September. A sealed estimate’s value is added here on the day the company reports.</p>
+        <p class="fine">Registration times up to the end of 2026 come from our private repository’s history and are not independently timestamped. From January 2027 each registration is also stamped by independent timestamp authorities in a public register.</p>
       </div>
 
       <div class="part">
@@ -217,7 +218,7 @@
   <section class="sec wrap" id="receipts" aria-labelledby="receipts-title">
     <div class="rail"><div class="rail-in">
       <h2 id="receipts-title">Receipts</h2>
-      <p>Each morning’s vintage is fingerprinted and committed to version control the same morning.</p>
+      <p>Each morning’s vintage is fingerprinted and committed to a private repository the same morning.</p>
     </div></div>
     <div class="content">
       <p>A receipt records when the vintage was written, the code version that wrote it, which companies were published or withheld, and two <span class="nowrap">SHA-256</span> fingerprints: one of the vintage’s manifest, and one over the list of every file in it with each file’s own fingerprint. Change one number in one file and the second fingerprint no longer matches.</p>
@@ -235,6 +236,7 @@
       <p style="margin-top:32px">To check a vintage we have sent you, its manifest must give the same fingerprint as the receipt:</p>
       <code class="code-line mono">sha256sum _manifest.json</code>
       <p class="fine" style="margin-top:20px">Receipts are kept in our version-controlled ledger, one per morning, and are open for audit on request.</p>
+      <p class="fine">Because that repository is private, a receipt shows today that a vintage has not changed since we sent it, not when it was written. From January 2027 each morning’s commitments will also go into a public register with independent timestamps, so anyone can check when an estimate was sealed, and that it has not changed since, without seeing the estimate before it is revealed.</p>
     </div>
   </section>
 

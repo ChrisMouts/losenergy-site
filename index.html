@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>LosEnergy – Daily generation for listed renewable producers</title>
-<meta name="description" content="Daily estimates of how much electricity Europe’s listed renewable producers generate, built plant by plant from public data and sealed before each company reports.">
+<title>LosEnergy – Britain’s wind farms, one by one</title>
+<meta name="description" content="An independent record of every wind farm in Great Britain whose output is published half-hourly: what each one metered, the output it was paid to turn down and the outages it declared, added up to the portfolios that own them, with estimates sealed before the owners report.">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://losenergy.eu/">
@@ -12,8 +12,8 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://losenergy.eu/">
 <meta property="og:site_name" content="LosEnergy">
-<meta property="og:title" content="LosEnergy – Daily generation for listed renewable producers">
-<meta property="og:description" content="Estimated every day from the plants up, sealed before each company reports.">
+<meta property="og:title" content="LosEnergy – Britain’s wind farms, one by one">
+<meta property="og:description" content="What Britain’s wind farms produced, what they lost, and why, added up to the portfolios that own them.">
 <meta property="og:image" content="https://losenergy.eu/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -22,7 +22,7 @@
 {"@context": "https://schema.org", "@graph": [
  {"@type": "Organization", "@id": "https://losenergy.eu/#org", "name": "LosEnergy", "url": "https://losenergy.eu/",
   "email": "chris@losenergy.eu",
-  "description": "Daily generation estimates for Europe’s listed renewable producers, built plant by plant from public data and sealed before each company reports."},
+  "description": "An independent record of Britain’s wind farms, added up to the portfolios that own them, with estimates sealed before the owners report."},
  {"@type": "WebSite", "@id": "https://losenergy.eu/#site", "name": "LosEnergy", "url": "https://losenergy.eu/",
   "publisher": {"@id": "https://losenergy.eu/#org"}}
 ]}
@@ -40,8 +40,8 @@
       LosEnergy
     </a>
     <nav class="nav" aria-label="Main">
+      <a href="#britain">Wind farms</a>
       <a href="#record">Record</a>
-      <a href="#coverage">Coverage</a>
       <a href="#team">Team</a>
       <a class="nav-keep" href="data/">Data</a>
       <a class="nav-cta nav-keep" href="#contact">Contact</a>
@@ -51,35 +51,105 @@
 
 <main id="main">
   <section class="hero wrap" id="top" aria-labelledby="hero-title">
-    <h1 id="hero-title">Daily generation for Europe’s listed renewable producers, weeks before they report it.</h1>
+    <h1 id="hero-title">What Britain’s wind farms produced, what they lost, and why.</h1>
     <div class="hero-copy">
-      <p class="lead">Built from the plants up, with each farm’s own meter wherever one is published. Every estimate is sealed before the company reports, then scored against its figure. The seals sit in a private repository today; public verification starts in January 2027.</p>
+      <p class="lead">An independent record of the 146 wind farms in Great Britain whose output is published half-hourly, added up to the portfolios that own them. Every estimate is sealed before the company reports, then scored against its figure. The seals sit in a private repository today; public verification starts in January 2027.</p>
       <div class="actions">
-        <a class="btn" href="mailto:chris@losenergy.eu?subject=Sample%20request">Request a sample</a>
+        <a class="btn" href="mailto:chris@losenergy.eu?subject=Walk-through">Ask for a walk-through</a>
         <a class="text-link" href="#record">See the record</a>
       </div>
     </div>
     <dl class="hero-stats">
+      <div><dt>Wind farms read every half hour</dt><dd class="hs-n" data-count="146">146</dd><dd class="hs-d">31.4&nbsp;GW across Great Britain, from Elexon’s settlement data</dd></div>
       <div><dt>Calls on the public record</dt><dd class="hs-n" data-count="12">12</dd><dd class="hs-d">3 scored, 9 to seal from 1 January</dd></div>
-      <div><dt>Countries read plant by plant</dt><dd class="hs-n" data-count="5">5</dd><dd class="hs-d">Farm meters in Britain, Ireland, Belgium and Denmark; Germany’s plant register</dd></div>
       <div><dt>Sealed</dt><dd class="hs-n">Daily</dd><dd class="hs-d">Fingerprinted and committed to a private repository every morning since 13 November 2026</dd></div>
     </dl>
+  </section>
+
+  <section class="block wrap" id="britain" aria-labelledby="britain-title">
+    <div class="block-head">
+      <h2 id="britain-title">Britain’s wind farms, one by one</h2>
+      <p>A record of every wind farm in Great Britain whose output is published half-hourly, 146 farms and 31.4&nbsp;GW, added up to the portfolios that own them, the listed wind trusts among them.</p>
+    </div>
+    <dl class="facts four">
+      <div><dt>What each farm metered</dt><dd>Every half hour, from Elexon’s settlement data, in every version the settlement runs publish.</dd></div>
+      <div><dt>What it was turned down by</dt><dd>The output it was paid to turn down in the Balancing Mechanism, and the outages it declared.</dd></div>
+      <div><dt>What it should have produced</dt><dd>From ERA5 winds at 100&nbsp;m over each farm, so a shortfall can be told apart from a calm month.</dd></div>
+      <div><dt>What it lost, and why</dt><dd>The gap between the two, split into curtailment, declared outages and what remains.</dd></div>
+    </dl>
+    <p class="block-foot">Smaller embedded farms without a Balancing Mechanism unit are not in the half-hourly data, so for each portfolio we state how much of it we see directly. We show counts here, never single farms or their owners.</p>
+  </section>
+
+  <section class="block wrap" id="uses" aria-labelledby="uses-title">
+    <div class="block-head">
+      <h2 id="uses-title">Who it is for</h2>
+      <p>The people who analyse, own, buy and lend against Britain’s wind farms. What we build next is decided by what they tell us they need.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Analysts and investors</dt><dd>How a trust’s generation is tracking against its budget, and why, before it reports.</dd></div>
+      <div><dt>Buyers, advisers and valuers</dt><dd>How a portfolio has performed against its P50, before the data room opens.</dd></div>
+      <div><dt>Lenders</dt><dd>Whether generation is holding up against the base case between reporting dates.</dd></div>
+    </dl>
+  </section>
+
+  <section class="block wrap" id="method" aria-labelledby="method-title">
+    <div class="block-head">
+      <h2 id="method-title">How it works</h2>
+      <p>Owners report what their farms produced once or twice a year. The farms’ meters report it every half hour. We build each portfolio from its farms up.</p>
+    </div>
+    <ol class="steps-row four" data-steps>
+      <li>
+        <div class="st-top"><span class="st-n">1</span><svg class="sv sv-plants" viewBox="0 0 160 64" aria-hidden="true"><circle class="p" cx="6.0" cy="10" r="2.6"/><circle class="p on" style="--d:0ms" cx="15.8" cy="10" r="2.6"/><circle class="p" cx="25.6" cy="10" r="2.6"/><circle class="p" cx="35.4" cy="10" r="2.6"/><circle class="p" cx="45.2" cy="10" r="2.6"/><circle class="p" cx="55.0" cy="10" r="2.6"/><circle class="p on" style="--d:90ms" cx="64.8" cy="10" r="2.6"/><circle class="p" cx="74.6" cy="10" r="2.6"/><circle class="p" cx="84.4" cy="10" r="2.6"/><circle class="p" cx="94.2" cy="10" r="2.6"/><circle class="p on" style="--d:180ms" cx="104.0" cy="10" r="2.6"/><circle class="p" cx="113.8" cy="10" r="2.6"/><circle class="p" cx="123.6" cy="10" r="2.6"/><circle class="p" cx="133.4" cy="10" r="2.6"/><circle class="p" cx="143.2" cy="10" r="2.6"/><circle class="p" cx="153.0" cy="10" r="2.6"/><circle class="p" cx="6.0" cy="24" r="2.6"/><circle class="p" cx="15.8" cy="24" r="2.6"/><circle class="p" cx="25.6" cy="24" r="2.6"/><circle class="p" cx="35.4" cy="24" r="2.6"/><circle class="p on" style="--d:270ms" cx="45.2" cy="24" r="2.6"/><circle class="p" cx="55.0" cy="24" r="2.6"/><circle class="p" cx="64.8" cy="24" r="2.6"/><circle class="p" cx="74.6" cy="24" r="2.6"/><circle class="p" cx="84.4" cy="24" r="2.6"/><circle class="p on" style="--d:360ms" cx="94.2" cy="24" r="2.6"/><circle class="p" cx="104.0" cy="24" r="2.6"/><circle class="p" cx="113.8" cy="24" r="2.6"/><circle class="p on" style="--d:450ms" cx="123.6" cy="24" r="2.6"/><circle class="p" cx="133.4" cy="24" r="2.6"/><circle class="p" cx="143.2" cy="24" r="2.6"/><circle class="p" cx="153.0" cy="24" r="2.6"/><circle class="p" cx="6.0" cy="38" r="2.6"/><circle class="p" cx="15.8" cy="38" r="2.6"/><circle class="p" cx="25.6" cy="38" r="2.6"/><circle class="p" cx="35.4" cy="38" r="2.6"/><circle class="p" cx="45.2" cy="38" r="2.6"/><circle class="p" cx="55.0" cy="38" r="2.6"/><circle class="p" cx="64.8" cy="38" r="2.6"/><circle class="p on" style="--d:540ms" cx="74.6" cy="38" r="2.6"/><circle class="p" cx="84.4" cy="38" r="2.6"/><circle class="p" cx="94.2" cy="38" r="2.6"/><circle class="p" cx="104.0" cy="38" r="2.6"/><circle class="p" cx="113.8" cy="38" r="2.6"/><circle class="p" cx="123.6" cy="38" r="2.6"/><circle class="p" cx="133.4" cy="38" r="2.6"/><circle class="p on" style="--d:630ms" cx="143.2" cy="38" r="2.6"/><circle class="p" cx="153.0" cy="38" r="2.6"/><circle class="p" cx="6.0" cy="52" r="2.6"/><circle class="p" cx="15.8" cy="52" r="2.6"/><circle class="p" cx="25.6" cy="52" r="2.6"/><circle class="p on" style="--d:720ms" cx="35.4" cy="52" r="2.6"/><circle class="p" cx="45.2" cy="52" r="2.6"/><circle class="p" cx="55.0" cy="52" r="2.6"/><circle class="p" cx="64.8" cy="52" r="2.6"/><circle class="p" cx="74.6" cy="52" r="2.6"/><circle class="p" cx="84.4" cy="52" r="2.6"/><circle class="p" cx="94.2" cy="52" r="2.6"/><circle class="p" cx="104.0" cy="52" r="2.6"/><circle class="p on" style="--d:810ms" cx="113.8" cy="52" r="2.6"/><circle class="p" cx="123.6" cy="52" r="2.6"/><circle class="p" cx="133.4" cy="52" r="2.6"/><circle class="p" cx="143.2" cy="52" r="2.6"/><circle class="p" cx="153.0" cy="52" r="2.6"/></svg></div>
+        <h3>Every farm</h3>
+        <p>The 146 wind farms in Great Britain whose output is published half-hourly, matched to the official registers.</p>
+      </li>
+      <li>
+        <div class="st-top"><span class="st-n">2</span><svg class="sv sv-share" viewBox="0 0 160 64" aria-hidden="true"><circle class="sh-bg" cx="24" cy="32" r="17"/><circle class="sh" style="--len:106.8;--on:106.8;--d:0ms" cx="24" cy="32" r="17" transform="rotate(-90 24 32)"/><circle class="sh-bg" cx="80" cy="32" r="17"/><circle class="sh" style="--len:106.8;--on:53.4;--d:160ms" cx="80" cy="32" r="17" transform="rotate(-90 80 32)"/><circle class="sh-bg" cx="136" cy="32" r="17"/><circle class="sh" style="--len:106.8;--on:26.7;--d:320ms" cx="136" cy="32" r="17" transform="rotate(-90 136 32)"/></svg></div>
+        <h3>Its owners</h3>
+        <p>Who holds each farm, and at what share. Versioned, so a figure uses the portfolio as it stood that day.</p>
+      </li>
+      <li>
+        <div class="st-top"><span class="st-n">3</span><svg class="sv sv-wave" viewBox="0 0 160 64" aria-hidden="true"><line class="wv-base" x1="2" y1="58" x2="158" y2="58"/><polyline class="wv" points="2.0,29.3 5.2,27.1 8.5,24.3 11.8,25.2 15.0,26.3 18.2,25.9 21.5,24.7 24.8,25.9 28.0,25.8 31.2,27.1 34.5,23.8 37.8,22.9 41.0,21.4 44.2,20.6 47.5,20.3 50.8,18.6 54.0,21.9 57.2,26.0 60.5,30.5 63.8,37.6 67.0,40.7 70.2,41.7 73.5,42.3 76.8,41.6 80.0,40.4 83.2,42.6 86.5,38.9 89.8,37.8 93.0,38.7 96.2,41.3 99.5,41.6 102.8,45.2 106.0,42.8 109.2,43.8 112.5,44.6 115.8,43.7 119.0,37.6 122.2,35.0 125.5,29.0 128.8,25.0 132.0,23.2 135.2,21.6 138.5,20.1 141.8,21.4 145.0,24.1 148.2,25.1 151.5,24.3 154.8,28.7 158.0,28.7"/></svg></div>
+        <h3>What it produced</h3>
+        <p>Its own meter, every half hour, with the output it was paid to turn down and the outages it declared.</p>
+      </li>
+      <li>
+        <div class="st-top"><span class="st-n">4</span><svg class="sv sv-sum" viewBox="0 0 160 64" aria-hidden="true"><rect class="sm s0" style="--d:0ms" x="4" y="20" width="44" height="14" rx="1.5"/><rect class="sm s1" style="--d:120ms" x="50" y="20" width="28" height="14" rx="1.5"/><rect class="sm s2" style="--d:240ms" x="80" y="20" width="36" height="14" rx="1.5"/><rect class="sm s3" style="--d:360ms" x="118" y="20" width="16" height="14" rx="1.5"/><rect class="sm s4" style="--d:480ms" x="136" y="20" width="12" height="14" rx="1.5"/><line class="sm-them" x1="144" y1="12" x2="144" y2="44"/><rect class="sm-them-bar" x="4" y="42" width="138" height="4" rx="1"/></svg></div>
+        <h3>The portfolio</h3>
+        <p>Every farm times its share, summed for each owner, sealed before the owner reports, and scored against its figure.</p>
+      </li>
+    </ol>
+    <p class="block-foot">The sources, the checks and what the record cannot see are on the <a href="data/#farms">data page</a>.</p>
+  </section>
+
+  <section class="block wrap" id="status" aria-labelledby="status-title">
+    <div class="block-head">
+      <h2 id="status-title">Where it stands</h2>
+      <p>What is in place today, and what is still being built and tested.</p>
+    </div>
+    <dl class="facts four">
+      <div><dt>In place</dt><dd>Metered output, curtailment and its payments, declared outages and owners, for all 146 farms</dd></div>
+      <div><dt>Being built</dt><dd>Expected output from the weather, and the split of each shortfall into its causes</dd></div>
+      <div><dt>Tested first</dt><dd>On 2025 and 2026, against pass marks written before the tests run, before anything is published</dd></div>
+      <div><dt>Sealed daily</dt><dd>Each morning’s record is fingerprinted, so what we knew on any day can be shown later</dd></div>
+    </dl>
+    <p class="block-foot">Results for single farms and owners go to clients under licence, after a legal review. They are not published here.</p>
   </section>
 
   <section class="block wrap" id="record" aria-labelledby="record-title">
     <div class="block-head">
       <h2 id="record-title">Sealed before they report</h2>
-      <p>Each call is committed before the company publishes, then scored against its own figure. Every call stays on the record, whatever the result. Choose one to see it.</p>
+      <p>Each call is committed before the company publishes, then scored against its own figure. Ten listed renewable companies are on the record, the two UK wind trusts among them. Every call stays on the record, whatever the result. Choose one to see it.</p>
     </div>
     <!-- record:start -->
     <div class="tl-wrap" data-timeline>
       <div class="tl">
-        <div class="tl-axis" aria-hidden="true"><span class="tl-m" style="--x:0.0%">Nov</span><span class="tl-m" style="--x:16.57%">Dec</span><span class="tl-m" style="--x:33.7%">Jan</span><span class="tl-m" style="--x:50.83%">Feb</span><span class="tl-m" style="--x:66.3%">Mar</span><span class="tl-m" style="--x:83.43%">Apr</span><span class="tl-asof" style="--x:14.36%">27 Nov</span></div>
-        <div class="tl-lane" aria-hidden="true"><i class="tl-mline" style="--x:16.57%"></i><i class="tl-mline" style="--x:33.7%"></i><i class="tl-mline" style="--x:50.83%"></i><i class="tl-mline" style="--x:66.3%"></i><i class="tl-mline" style="--x:83.43%"></i><i class="tl-now" style="--x:14.36%"></i></div>
+        <div class="tl-axis" aria-hidden="true"><span class="tl-m" style="--x:0.0%">Nov</span><span class="tl-m" style="--x:16.57%">Dec</span><span class="tl-m" style="--x:33.7%">Jan</span><span class="tl-m" style="--x:50.83%">Feb</span><span class="tl-m" style="--x:66.3%">Mar</span><span class="tl-m" style="--x:83.43%">Apr</span><span class="tl-asof" style="--x:21.55%">10 Dec</span></div>
+        <div class="tl-lane" aria-hidden="true"><i class="tl-mline" style="--x:16.57%"></i><i class="tl-mline" style="--x:33.7%"></i><i class="tl-mline" style="--x:50.83%"></i><i class="tl-mline" style="--x:66.3%"></i><i class="tl-mline" style="--x:83.43%"></i><i class="tl-now" style="--x:21.55%"></i></div>
         <ol class="tl-list" aria-label="Calls on the public record">
           <li class="tl-group">Nine months 2026</li><li><button type="button" class="tl-row s-scored" data-call="0" aria-pressed="false" style="--i:0"><span class="tl-name"><b>PNE</b><em>Q3 2026</em></span><span class="tl-track" aria-hidden="true"><i class="tl-bar" style="--a:1.66%;--b:6.08%"></i><i class="tl-seal" style="--x:1.66%"></i><i class="tl-rep" style="--x:6.08%"></i><span class="tl-lab" style="--x:6.08%">8 days ahead</span></span><span class="tl-res ours">+3.4%</span><span class="sr-only">PNE AG, third quarter 2026: sealed 4 Nov 2026, reported 12 Nov 2026, 8 days later; our estimate 187.1 GWh against 181.0 GWh, +3.4%.</span></button></li><li><button type="button" class="tl-row s-scored" data-call="1" aria-pressed="false" style="--i:1"><span class="tl-name"><b>Solaria</b><em>Q3 2026</em></span><span class="tl-track" aria-hidden="true"><i class="tl-bar" style="--a:4.42%;--b:9.94%"></i><i class="tl-seal" style="--x:4.42%"></i><i class="tl-rep" style="--x:9.94%"></i><span class="tl-lab" style="--x:9.94%">10 days ahead</span></span><span class="tl-res ours">+5.8%</span><span class="sr-only">Solaria, third quarter 2026: sealed 9 Nov 2026, reported 19 Nov 2026, 10 days later; our estimate 1,508.3 GWh against 1,426.0 GWh, +5.8%.</span></button></li><li><button type="button" class="tl-row s-scored" data-call="2" aria-pressed="false" style="--i:2"><span class="tl-name"><b>7C Solarparken</b><em>Q3 2026</em></span><span class="tl-track" aria-hidden="true"><i class="tl-bar" style="--a:1.66%;--b:12.71%"></i><i class="tl-seal" style="--x:1.66%"></i><i class="tl-rep" style="--x:12.71%"></i><span class="tl-lab" style="--x:12.71%">20 days ahead</span></span><span class="tl-res ours">+3.5%</span><span class="sr-only">7C Solarparken, third quarter 2026: sealed 4 Nov 2026, reported 24 Nov 2026, 20 days later; our estimate 158.4 GWh against 153.0 GWh, +3.5%.</span></button></li><li class="tl-group">Full year 2026</li><li><button type="button" class="tl-row s-to-seal" data-call="3" aria-pressed="false" style="--i:3"><span class="tl-name"><b>EDP Renováveis</b></span><span class="tl-track" aria-hidden="true"><i class="tl-dash" style="--a:33.7%;--b:44.2%"></i><i class="tl-ring" style="--x:33.7%"></i><i class="tl-due" style="--x:44.2%"></i></span><span class="tl-res muted">by 20 Jan</span><span class="sr-only">EDP Renováveis, full year 2026: sealed from 1 Jan 2027, by 20 Jan 2027 at the latest.</span></button></li><li><button type="button" class="tl-row s-to-seal" data-call="4" aria-pressed="false" style="--i:4"><span class="tl-name"><b>Greencoat UK Wind</b></span><span class="tl-track" aria-hidden="true"><i class="tl-dash" style="--a:33.7%;--b:48.62%"></i><i class="tl-ring" style="--x:33.7%"></i><i class="tl-due" style="--x:48.62%"></i></span><span class="tl-res muted">by 28 Jan</span><span class="sr-only">Greencoat UK Wind, full year 2026: sealed from 1 Jan 2027, by 28 Jan 2027 at the latest.</span></button></li><li><button type="button" class="tl-row s-to-seal" data-call="5" aria-pressed="false" style="--i:5"><span class="tl-name"><b>TRIG</b></span><span class="tl-track" aria-hidden="true"><i class="tl-dash" style="--a:33.7%;--b:51.38%"></i><i class="tl-ring" style="--x:33.7%"></i><i class="tl-due" style="--x:51.38%"></i></span><span class="tl-res muted">by 2 Feb</span><span class="sr-only">TRIG, full year 2026: sealed from 1 Jan 2027, by 2 Feb 2027 at the latest.</span></button></li><li><button type="button" class="tl-row s-to-seal" data-call="6" aria-pressed="false" style="--i:6"><span class="tl-name"><b>RWE</b></span><span class="tl-track" aria-hidden="true"><i class="tl-dash" style="--a:33.7%;--b:51.93%"></i><i class="tl-ring" style="--x:33.7%"></i><i class="tl-due" style="--x:51.93%"></i></span><span class="tl-res muted">by 3 Feb</span><span class="sr-only">RWE, full year 2026: sealed from 1 Jan 2027, by 3 Feb 2027 at the latest.</span></button></li><li><button type="button" class="tl-row s-to-seal" data-call="7" aria-pressed="false" style="--i:7"><span class="tl-name"><b>Ørsted</b></span><span class="tl-track" aria-hidden="true"><i class="tl-dash" style="--a:33.7%;--b:52.49%"></i><i class="tl-ring" style="--x:33.7%"></i><i class="tl-due" style="--x:52.49%"></i></span><span class="tl-res muted">by 4 Feb</span><span class="sr-only">Ørsted, full year 2026: sealed from 1 Jan 2027, by 4 Feb 2027 at the latest.</span></button></li><li><button type="button" class="tl-row s-to-seal" data-call="8" aria-pressed="false" style="--i:8"><span class="tl-name"><b>Solaria</b></span><span class="tl-track" aria-hidden="true"><i class="tl-dash" style="--a:33.7%;--b:63.54%"></i><i class="tl-ring" style="--x:33.7%"></i><i class="tl-due" style="--x:63.54%"></i></span><span class="tl-res muted">by 24 Feb</span><span class="sr-only">Solaria, full year 2026: sealed from 1 Jan 2027, by 24 Feb 2027 at the latest.</span></button></li><li><button type="button" class="tl-row s-to-seal" data-call="9" aria-pressed="false" style="--i:9"><span class="tl-name"><b>PNE</b></span><span class="tl-track" aria-hidden="true"><i class="tl-dash" style="--a:33.7%;--b:79.01%"></i><i class="tl-ring" style="--x:33.7%"></i><i class="tl-due" style="--x:79.01%"></i></span><span class="tl-res muted">by 24 Mar</span><span class="sr-only">PNE AG, full year 2026: sealed from 1 Jan 2027, by 24 Mar 2027 at the latest.</span></button></li><li><button type="button" class="tl-row s-to-seal" data-call="10" aria-pressed="false" style="--i:10"><span class="tl-name"><b>Energiekontor</b></span><span class="tl-track" aria-hidden="true"><i class="tl-dash" style="--a:33.7%;--b:80.11%"></i><i class="tl-ring" style="--x:33.7%"></i><i class="tl-due" style="--x:80.11%"></i></span><span class="tl-res muted">by 26 Mar</span><span class="sr-only">Energiekontor, full year 2026: sealed from 1 Jan 2027, by 26 Mar 2027 at the latest.</span></button></li><li><button type="button" class="tl-row s-to-seal" data-call="11" aria-pressed="false" style="--i:11"><span class="tl-name"><b>clearvise</b></span><span class="tl-track" aria-hidden="true"><i class="tl-dash" style="--a:33.7%;--b:91.16%"></i><i class="tl-ring" style="--x:33.7%"></i><i class="tl-due" style="--x:91.16%"></i></span><span class="tl-res muted">by 15 Apr</span><span class="sr-only">clearvise, full year 2026: sealed from 1 Jan 2027, by 15 Apr 2027 at the latest.</span></button></li>
         </ol>
-        <div class="tl-key" aria-hidden="true"><span><i class="k-seal"></i>Sealed by us</span><span><i class="k-rep"></i>Reported by the company</span><span><i class="k-due"></i>Report expected</span><span><i class="k-now"></i>As of 27 Nov 2026</span></div>
+        <div class="tl-key" aria-hidden="true"><span><i class="k-seal"></i>Sealed by us</span><span><i class="k-rep"></i>Reported by the company</span><span><i class="k-due"></i>Report expected</span><span><i class="k-now"></i>As of 10 Dec 2026</span></div>
       </div>
       <div class="tl-detail" data-tl-detail data-default="2" aria-live="polite"><p class="td-k">Latest result</p><h3>7C Solarparken, third quarter 2026</h3><p class="td-sub">Sealed 4 Nov 2026, 15:53 UTC. Reported 24 Nov 2026, 20 days later.</p><div class="td-big"><span class="td-err">+3.5%</span><span>158.4 GWh sealed against 153.0 GWh reported.</span></div><p class="td-note">First sealed at 00:00 UTC and revised at 15:53 UTC the same day; the revision is the one scored. Scored on metered output, reported with its nine-month results; on the nine months, +1.4%. Same period last year was not sealed for this report.</p><div class="db"><div class="db-row"><span class="db-l">Our estimate</span><span class="db-t"><i class="db-zero"></i><i class="db-bar ours" style="left:50.00%;width:8.75%"></i></span><span class="db-v">+3.5%</span></div><div class="db-row"><span class="db-l">Seasonal normal</span><span class="db-t"><i class="db-zero"></i><i class="db-bar base" style="left:50.00%;width:11.25%"></i></span><span class="db-v">+4.5%</span></div><div class="db-row"><span class="db-l">Same period last year</span><span class="db-t"></span><span class="db-v">not sealed</span></div></div></div>
     </div>
@@ -91,7 +161,7 @@
   <section class="block wrap" id="coverage" aria-labelledby="coverage-title">
     <div class="block-head">
       <h2 id="coverage-title">How closely we see each country</h2>
-      <p>The sharper the country, the closer we read its plants: each farm’s own meter where one is published, the country’s output where it is not.</p>
+      <p>The record covers companies across Europe, so we read more than Britain. The sharper the country, the closer we read its plants: each farm’s own meter where one is published, the country’s output where it is not.</p>
     </div>
     <div class="cov" data-coverage>
       <div class="cov-map">
@@ -152,63 +222,6 @@
     <p class="block-foot">Which data feeds which estimate, company by company, is on the <a href="data/#coverage">data page</a>. We show counts, never single plants or their owners.</p>
   </section>
 
-  <section class="block wrap" id="method" aria-labelledby="method-title">
-    <div class="block-head">
-      <h2 id="method-title">How it works</h2>
-      <p>Companies report what they produced once a quarter or <span class="nowrap">half-year</span>. Plants and grids report it every day. We build each company from its plants up.</p>
-    </div>
-    <ol class="steps-row four" data-steps>
-      <li>
-        <div class="st-top"><span class="st-n">1</span><svg class="sv sv-plants" viewBox="0 0 160 64" aria-hidden="true"><circle class="p" cx="6.0" cy="10" r="2.6"/><circle class="p on" style="--d:0ms" cx="15.8" cy="10" r="2.6"/><circle class="p" cx="25.6" cy="10" r="2.6"/><circle class="p" cx="35.4" cy="10" r="2.6"/><circle class="p" cx="45.2" cy="10" r="2.6"/><circle class="p" cx="55.0" cy="10" r="2.6"/><circle class="p on" style="--d:90ms" cx="64.8" cy="10" r="2.6"/><circle class="p" cx="74.6" cy="10" r="2.6"/><circle class="p" cx="84.4" cy="10" r="2.6"/><circle class="p" cx="94.2" cy="10" r="2.6"/><circle class="p on" style="--d:180ms" cx="104.0" cy="10" r="2.6"/><circle class="p" cx="113.8" cy="10" r="2.6"/><circle class="p" cx="123.6" cy="10" r="2.6"/><circle class="p" cx="133.4" cy="10" r="2.6"/><circle class="p" cx="143.2" cy="10" r="2.6"/><circle class="p" cx="153.0" cy="10" r="2.6"/><circle class="p" cx="6.0" cy="24" r="2.6"/><circle class="p" cx="15.8" cy="24" r="2.6"/><circle class="p" cx="25.6" cy="24" r="2.6"/><circle class="p" cx="35.4" cy="24" r="2.6"/><circle class="p on" style="--d:270ms" cx="45.2" cy="24" r="2.6"/><circle class="p" cx="55.0" cy="24" r="2.6"/><circle class="p" cx="64.8" cy="24" r="2.6"/><circle class="p" cx="74.6" cy="24" r="2.6"/><circle class="p" cx="84.4" cy="24" r="2.6"/><circle class="p on" style="--d:360ms" cx="94.2" cy="24" r="2.6"/><circle class="p" cx="104.0" cy="24" r="2.6"/><circle class="p" cx="113.8" cy="24" r="2.6"/><circle class="p on" style="--d:450ms" cx="123.6" cy="24" r="2.6"/><circle class="p" cx="133.4" cy="24" r="2.6"/><circle class="p" cx="143.2" cy="24" r="2.6"/><circle class="p" cx="153.0" cy="24" r="2.6"/><circle class="p" cx="6.0" cy="38" r="2.6"/><circle class="p" cx="15.8" cy="38" r="2.6"/><circle class="p" cx="25.6" cy="38" r="2.6"/><circle class="p" cx="35.4" cy="38" r="2.6"/><circle class="p" cx="45.2" cy="38" r="2.6"/><circle class="p" cx="55.0" cy="38" r="2.6"/><circle class="p" cx="64.8" cy="38" r="2.6"/><circle class="p on" style="--d:540ms" cx="74.6" cy="38" r="2.6"/><circle class="p" cx="84.4" cy="38" r="2.6"/><circle class="p" cx="94.2" cy="38" r="2.6"/><circle class="p" cx="104.0" cy="38" r="2.6"/><circle class="p" cx="113.8" cy="38" r="2.6"/><circle class="p" cx="123.6" cy="38" r="2.6"/><circle class="p" cx="133.4" cy="38" r="2.6"/><circle class="p on" style="--d:630ms" cx="143.2" cy="38" r="2.6"/><circle class="p" cx="153.0" cy="38" r="2.6"/><circle class="p" cx="6.0" cy="52" r="2.6"/><circle class="p" cx="15.8" cy="52" r="2.6"/><circle class="p" cx="25.6" cy="52" r="2.6"/><circle class="p on" style="--d:720ms" cx="35.4" cy="52" r="2.6"/><circle class="p" cx="45.2" cy="52" r="2.6"/><circle class="p" cx="55.0" cy="52" r="2.6"/><circle class="p" cx="64.8" cy="52" r="2.6"/><circle class="p" cx="74.6" cy="52" r="2.6"/><circle class="p" cx="84.4" cy="52" r="2.6"/><circle class="p" cx="94.2" cy="52" r="2.6"/><circle class="p" cx="104.0" cy="52" r="2.6"/><circle class="p on" style="--d:810ms" cx="113.8" cy="52" r="2.6"/><circle class="p" cx="123.6" cy="52" r="2.6"/><circle class="p" cx="133.4" cy="52" r="2.6"/><circle class="p" cx="143.2" cy="52" r="2.6"/><circle class="p" cx="153.0" cy="52" r="2.6"/></svg></div>
-        <h3>Every plant</h3>
-        <p>Each company’s farms and solar parks, from its own reports, checked against the official registers.</p>
-      </li>
-      <li>
-        <div class="st-top"><span class="st-n">2</span><svg class="sv sv-share" viewBox="0 0 160 64" aria-hidden="true"><circle class="sh-bg" cx="24" cy="32" r="17"/><circle class="sh" style="--len:106.8;--on:106.8;--d:0ms" cx="24" cy="32" r="17" transform="rotate(-90 24 32)"/><circle class="sh-bg" cx="80" cy="32" r="17"/><circle class="sh" style="--len:106.8;--on:53.4;--d:160ms" cx="80" cy="32" r="17" transform="rotate(-90 80 32)"/><circle class="sh-bg" cx="136" cy="32" r="17"/><circle class="sh" style="--len:106.8;--on:26.7;--d:320ms" cx="136" cy="32" r="17" transform="rotate(-90 136 32)"/></svg></div>
-        <h3>Its owner</h3>
-        <p>Who holds each plant, and at what share. Versioned, so an estimate uses the fleet as it stood that day.</p>
-      </li>
-      <li>
-        <div class="st-top"><span class="st-n">3</span><svg class="sv sv-wave" viewBox="0 0 160 64" aria-hidden="true"><line class="wv-base" x1="2" y1="58" x2="158" y2="58"/><polyline class="wv" points="2.0,29.3 5.2,27.1 8.5,24.3 11.8,25.2 15.0,26.3 18.2,25.9 21.5,24.7 24.8,25.9 28.0,25.8 31.2,27.1 34.5,23.8 37.8,22.9 41.0,21.4 44.2,20.6 47.5,20.3 50.8,18.6 54.0,21.9 57.2,26.0 60.5,30.5 63.8,37.6 67.0,40.7 70.2,41.7 73.5,42.3 76.8,41.6 80.0,40.4 83.2,42.6 86.5,38.9 89.8,37.8 93.0,38.7 96.2,41.3 99.5,41.6 102.8,45.2 106.0,42.8 109.2,43.8 112.5,44.6 115.8,43.7 119.0,37.6 122.2,35.0 125.5,29.0 128.8,25.0 132.0,23.2 135.2,21.6 138.5,20.1 141.8,21.4 145.0,24.1 148.2,25.1 151.5,24.3 154.8,28.7 158.0,28.7"/></svg></div>
-        <h3>What it produced</h3>
-        <p>The plant’s own meter where one is published: 43 British wind farms every half hour, Danish farms every month. Elsewhere, the country’s output that day.</p>
-      </li>
-      <li>
-        <div class="st-top"><span class="st-n">4</span><svg class="sv sv-sum" viewBox="0 0 160 64" aria-hidden="true"><rect class="sm s0" style="--d:0ms" x="4" y="20" width="44" height="14" rx="1.5"/><rect class="sm s1" style="--d:120ms" x="50" y="20" width="28" height="14" rx="1.5"/><rect class="sm s2" style="--d:240ms" x="80" y="20" width="36" height="14" rx="1.5"/><rect class="sm s3" style="--d:360ms" x="118" y="20" width="16" height="14" rx="1.5"/><rect class="sm s4" style="--d:480ms" x="136" y="20" width="12" height="14" rx="1.5"/><line class="sm-them" x1="144" y1="12" x2="144" y2="44"/><rect class="sm-them-bar" x="4" y="42" width="138" height="4" rx="1"/></svg></div>
-        <h3>The company</h3>
-        <p>Every plant times its share, summed, sealed before the company reports, and scored against its figure.</p>
-      </li>
-    </ol>
-    <p class="block-foot">The method in full, with the receipts, is on the <a href="data/#method">data page</a>.</p>
-  </section>
-
-  <section class="block wrap" id="britain" aria-labelledby="britain-title">
-    <div class="block-head">
-      <h2 id="britain-title">Britain’s wind farms, one by one</h2>
-      <p>What we are building next: a record of every wind farm in Great Britain whose output is published half-hourly, 146 farms and 31.4&nbsp;GW, added up to the portfolios that own them, the listed wind trusts among them.</p>
-    </div>
-    <dl class="facts">
-      <div><dt>What each farm metered</dt><dd>Every half hour, from Elexon’s settlement data, with the output it was paid to turn down and the outages it declared. In place today.</dd></div>
-      <div><dt>What it should have produced</dt><dd>From ERA5 winds at 100&nbsp;m over each farm. Being built, and tested on 2025 and 2026 before anything is published.</dd></div>
-      <div><dt>What it lost, and why</dt><dd>The gap between the two, split into curtailment, declared outages and what remains. Being built.</dd></div>
-    </dl>
-    <p class="block-foot">To hear how it could serve your work, write to <a href="mailto:chris@losenergy.eu?subject=GB%20wind%20farm%20record">chris@losenergy.eu</a>.</p>
-  </section>
-
-  <section class="block wrap" id="delivery" aria-labelledby="delivery-title">
-    <div class="block-head">
-      <h2 id="delivery-title">What arrives each morning</h2>
-      <p>One vintage a day, built so it can be backtested honestly.</p>
-    </div>
-    <dl class="facts four">
-      <div><dt>Granularity</dt><dd>Each company, by bidding zone and production type, per day</dd></div>
-      <div><dt>Point in time</dt><dd>Every row carries the day produced and the moment it was known. Rows are added, never changed</dd></div>
-      <div><dt>History</dt><dd>From 2021 or 2023, rebuilt with the same code; live since 13&nbsp;November&nbsp;2026</dd></div>
-      <div><dt>Format</dt><dd>Parquet files every morning, with a manifest of sources and their licence terms</dd></div>
-    </dl>
-    <p class="block-foot">Field definitions, how the history is built and every source are on the <a href="data/#delivery">data page</a>.</p>
-  </section>
-
   <section class="block wrap" id="team" aria-labelledby="team-title">
     <div class="block-head">
       <h2 id="team-title">Who we are</h2>
@@ -229,9 +242,9 @@
   </section>
 
   <section class="contact wrap" id="contact" aria-labelledby="contact-title">
-    <h2 id="contact-title">Ask for a sample</h2>
-    <p>We’re opening the data to a small number of funds and research teams. Write to us for a sample vintage and a walk-through of the method.</p>
-    <a class="email" href="mailto:chris@losenergy.eu?subject=Sample%20request">chris@losenergy.eu</a>
+    <h2 id="contact-title">Ask for a walk-through</h2>
+    <p>We are working with a small number of analysts, investors and lenders in British wind. Write to us for a walk-through of the method; samples follow under a short licence.</p>
+    <a class="email" href="mailto:chris@losenergy.eu?subject=Walk-through">chris@losenergy.eu</a>
   </section>
 </main>
 

@@ -6,13 +6,13 @@ The LosEnergy website: two static pages, served by GitHub Pages at https://losen
 
 | File | What it is |
 | --- | --- |
-| `index.html` | The home page: the hero, the record timeline, the map of how closely we see each country, how it works, what arrives each morning, the team, contact |
-| `data/index.html` | The data page, at `/data/`: every registration, the receipts, the method, coverage by country and by company, the delivery schema, the sources |
+| `index.html` | The home page: the hero, Britain’s wind farm record, who it is for, how it works, where it stands, the record timeline, the map of how closely we see each country, the team, contact |
+| `data/index.html` | The data page, at `/data/`: the wind farm record and what it cannot see, every registration, the receipts, the method, coverage by country and by company, the delivery schema, the sources |
 | `assets/site.css` | The styles both pages share |
 | `assets/site.js` | The record timeline's and the map's interaction and reveal, the steps' drawing, the counting numbers, the receipt animation. The pages read fine without it |
 | `assets/fonts/` | Archivo and Martian Mono, served from this site so no visitor data goes to a font CDN. Both under the SIL Open Font License (the `OFL-*.txt` files) |
 | `404.html` | The page GitHub Pages shows for an address that does not exist |
-| `favicon.svg`, `og.png` | The browser-tab icon and the image shown when the link is shared |
+| `favicon.svg`, `og.png` | The browser-tab icon and the image shown when the link is shared. `og.png` is drawn from `tools/og/og.html`: edit it and run `node tools/og/render.js` (needs Playwright) |
 | `CNAME` | Tells GitHub Pages the site's domain: `losenergy.eu` |
 | `robots.txt`, `sitemap.xml` | For search engines |
 | `.nojekyll` | Tells GitHub Pages to publish the files as they are |

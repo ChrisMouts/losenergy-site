@@ -41,8 +41,9 @@
 <main id="main">
   <header class="page-head wrap" id="top">
     <h1>Data and method</h1>
-    <p class="lead">Everything behind the numbers on the home page: every registered estimate, the daily receipts, how the estimates are made, what a delivery contains and where the data comes from.</p>
+    <p class="lead">Everything behind the home page: what the wind farm record holds and what it cannot see, every registered estimate, the daily receipts, how the estimates are made, what a delivery contains and where the data comes from.</p>
     <ul class="toc" aria-label="On this page">
+      <li><a href="#farms">Wind farms</a></li>
       <li><a href="#record">The record</a></li>
       <li><a href="#receipts">Receipts</a></li>
       <li><a href="#method">Method</a></li>
@@ -52,11 +53,35 @@
     </ul>
   </header>
 
+  <section class="sec wrap" id="farms" aria-labelledby="farms-title">
+    <div class="rail"><div class="rail-in">
+      <h2 id="farms-title">The wind farm record</h2>
+      <p>What we hold for each of the 146 wind farms in Great Britain whose output is published half-hourly, where it comes from, and what it cannot see.</p>
+    </div></div>
+    <div class="content">
+      <ul class="sources">
+        <li><b>Metered output</b><span>Each farm’s Balancing Mechanism unit, every half hour, from Elexon’s settlement data. It arrives within about a week and is revised by later settlement runs; every version is kept, and each figure says which one it uses.</span></li>
+        <li><b>Curtailment</b><span>The accepted bid volumes by which each farm was turned down in the Balancing Mechanism, and the payments for them, which Elexon publishes within a day. Turn-ups are kept apart, not netted. Our 2023 payments matched the Renewable Energy Foundation’s published figures to within 0.1% for the twelve farms we compared.</span></li>
+        <li><b>Outages</b><span>What each farm declared under REMIT.</span></li>
+        <li><b>Owners</b><span>Who holds each farm and at what share, from owners’ reports and the official registers, versioned by date.</span></li>
+        <li><b>Expected output</b><span>From ERA5 winds at 100&nbsp;m over each farm. Being built, and tested on 2025 and 2026 against pass marks written before the tests run.</span></li>
+      </ul>
+      <div class="part" style="margin-top:40px">
+        <h3>What it cannot see</h3>
+        <p>Turn-downs arranged outside the Balancing Mechanism, such as trades ahead of delivery and distribution-network limits on embedded farms, so curtailment is a floor. Smaller embedded farms without a Balancing Mechanism unit are not in the half-hourly data, so for each portfolio we state how much of it we see directly.</p>
+      </div>
+      <div class="part">
+        <h3>What is published</h3>
+        <p>Counts and method only. Results for single farms and owners go to clients under licence, after a legal review.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="sec wrap" id="record" aria-labelledby="record-title">
     <div class="rail"><div class="rail-in">
       <h2 id="record-title">The record</h2>
       <p>Every registration, in the order it was made. An estimate stays sealed until the company reports.</p>
-      <p class="as-of">As of 27 November 2026</p>
+      <p class="as-of">As of 10 December 2026</p>
     </div></div>
     <div class="content">
       <div class="part">
@@ -428,11 +453,12 @@
     <div class="content">
       <ul class="sources">
         <li><b>ENTSO-E Transparency Platform</b><span>Actual generation and installed capacity by bidding zone and production type</span><em>Source: ENTSO-E Transparency Platform.</em></li>
-        <li><b>Elexon BMRS</b><span>Metered output of British wind farms, from settlement data</span><em>Contains BSC information licensed under the <a href="https://www.elexon.co.uk/bsc/data/open-data-requests/bsc-open-data-licence/">BSC Open Data Licence</a>.</em></li>
+        <li><b>Elexon BMRS</b><span>Metered output of British wind farms from settlement data, Balancing Mechanism acceptances and their payments, and outages declared under REMIT</span><em>Contains BSC information licensed under the <a href="https://www.elexon.co.uk/bsc/data/open-data-requests/bsc-open-data-licence/">BSC Open Data Licence</a>.</em></li>
         <li><b>National Energy System Operator</b><span>British embedded wind and solar generation</span><em>Supported by National Energy SO Open Data</em></li>
         <li><b>Department for Energy Security and Net Zero</b><span>British installed capacity</span><em>Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</em></li>
         <li><b>Bundesnetzagentur, Marktstammdatenregister</b><span>Germany’s register of every power plant: capacity, commissioning date and place, used to check each company’s German fleet</span><em>Data licence Germany, attribution, version 2.0 (<a href="https://www.govdata.de/dl-de/by-2-0">dl-de/by-2-0</a>).</em></li>
         <li><b>National capacity statistics</b><span>Installed capacity for Spain, Portugal, Ireland, Sweden and Belgium, from grid operators and industry bodies, including Red Eléctrica and REN</span></li>
+        <li><b>Copernicus Climate Change Service, ERA5</b><span>Hourly winds at 100&nbsp;m, for each farm’s expected output, which is being built</span><em>Contains modified Copernicus Climate Change Service information, 2026.</em></li>
         <li><b>Company reports</b><span>Fleets, stakes and reported production, from annual and interim reports</span></li>
       </ul>
       <p style="margin-top:24px">Plant-level data from Ireland’s market operator and Denmark’s energy agency is used under their own terms and shown here only as counts. The licence terms of every source are recorded with each vintage and are available on request.</p>

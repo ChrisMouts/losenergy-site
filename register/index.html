@@ -58,12 +58,12 @@
     </div></div>
     <div class="content">
       <ul class="sources">
-        <li><b>register.jsonl</b><span>One line per entry: its number, its time, its commitment and the fingerprint of the line before.</span></li>
-        <li><b>roots/</b><span>One root a day, combining the previous root with the day’s new commitments, timestamped by two independent authorities and anchored with OpenTimestamps.</span></li>
+        <li><b>register/entries.jsonl</b><span>One line per entry: its number, its time, a public label, its commitment and the fingerprint of the line before.</span></li>
+        <li><b>roots/</b><span>One statement a day that fixes the register as it stands, stamped by two independent timestamp authorities and anchored in Bitcoin with OpenTimestamps.</span></li>
         <li><b>reveals/</b><span>For each revealed entry, the record and its salt, published once the truth is in: a company has reported, or a month has settled.</span></li>
         <li><b>verify.py</b><span>The checker, written from the specification alone, without reading the code that seals.</span></li>
       </ul>
-      <p style="margin-top:24px">It all lives in one public repository, <a class="text-link" href="https://github.com/ChrisMouts/losenergy-register">ChrisMouts/losenergy-register</a>, with the specification in <span class="mono">SPEC.md</span>.</p>
+      <p style="margin-top:24px">It all lives in one public repository, <a class="text-link" href="https://github.com/ChrisMouts/losenergy-register">ChrisMouts/losenergy-register</a>, with the format in <span class="mono">SEALING_FORMAT.md</span>.</p>
     </div>
   </section>
 
@@ -77,7 +77,7 @@
         <li><div><h3>A salted record</h3><p>Each record, whether an estimate, a flag, a call or a document, is written in one fixed form and given a random 32-byte salt.</p></div></li>
         <li><div><h3>A commitment</h3><p>Its commitment is the SHA-256 fingerprint of the salt and the record. Only the commitment is published, and without the salt nobody can find the number by trying values.</p></div></li>
         <li><div><h3>A chain</h3><p>Each register line carries the fingerprint of the line before it, so no entry can be removed or reordered unnoticed.</p></div></li>
-        <li><div><h3>A stamped root</h3><p>Once a day the new commitments are combined, with the previous root, into one root. Two timestamp authorities sign it, and OpenTimestamps anchors it in Bitcoin.</p></div></li>
+        <li><div><h3>A daily statement</h3><p>Once a day a short statement fixes the register as it stands: the Merkle root of the day’s entries, the newest line, and the fingerprint of the day before. Two timestamp authorities, today DigiCert and Sectigo, sign it, and OpenTimestamps anchors it in Bitcoin.</p></div></li>
         <li><div><h3>A reveal</h3><p>Once the truth is in, when a company has reported or a month has settled, we publish the record and its salt. Anyone can recompute the commitment and compare.</p></div></li>
       </ol>
     </div>
@@ -86,13 +86,14 @@
   <section class="sec wrap" id="check" aria-labelledby="check-title">
     <div class="rail"><div class="rail-in">
       <h2 id="check-title">Check it yourself</h2>
-      <p>You need Python 3.9 or later and OpenSSL.</p>
+      <p>You need Python 3 and OpenSSL. None of our code is needed.</p>
     </div></div>
     <div class="content">
       <code class="code-line mono">git clone https://github.com/ChrisMouts/losenergy-register
 cd losenergy-register
-python3 verify.py</code>
-      <p style="margin-top:20px">It prints PASS, or each problem it finds. The same repository holds a test register built from the specification’s test vectors, and the tests that check the checker.</p>
+python3 verify.py
+python3 verify.py --tamper-test</code>
+      <p style="margin-top:20px">The first command prints PASS, or each problem it finds. The second changes one thing at a time and shows that each change is caught. <span class="mono">python3 verify.py --self-test sealing_test_vectors.json</span> reproduces every value in the format’s test vectors from their inputs.</p>
     </div>
   </section>
 
@@ -102,7 +103,7 @@ python3 verify.py</code>
       <p>That the record is intact, not that it was right.</p>
     </div></div>
     <div class="content">
-      <p>A pass means that every entry is chained to the one before it, every daily root matches the register, each root was stamped by at least one independent authority by the end of the day after its date, and every reveal opens its commitment.</p>
+      <p>A pass means that every entry is chained to the one before it, every daily statement recomputes from the register and links to the day before, each statement carries at least one valid stamp from an independent authority, and every reveal opens its commitment. The stamp’s time is when the entry is known to have existed.</p>
       <p>It does not mean that an estimate was right. How close each one came is on the <a class="text-link" href="../#record">record</a>.</p>
     </div>
   </section>
@@ -112,7 +113,7 @@ python3 verify.py</code>
       <h2 id="history-title">History</h2>
     </div></div>
     <div class="content">
-      <p>The register starts with the first sealing run of 2027. Ledger rows kept since 13 November 2026 enter it as backfills, each labelled with the date it was first independently timestamped; their earlier dates are our own claim.</p>
+      <p>The register started on 11 December 2026, with 28 entries. Ledger rows kept since 13 November 2026 entered it that day, each labelled as first independently timestamped on 11 December 2026; their earlier dates are our own claim.</p>
     </div>
   </section>
 </main>

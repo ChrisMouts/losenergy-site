@@ -60,7 +60,7 @@
       <ul class="sources">
         <li><b>register/entries.jsonl</b><span>One line per entry: its number, its time, a public label, its commitment and the fingerprint of the line before.</span></li>
         <li><b>roots/</b><span>One statement a day that fixes the register as it stands, stamped by two independent timestamp authorities and anchored in Bitcoin with OpenTimestamps.</span></li>
-        <li><b>reveals/</b><span>For each revealed entry, the record and its salt, published once the truth is in: a company has reported, or a month has settled.</span></li>
+        <li><b>reveals/</b><span>For each revealed entry, the record and its salt: for an estimate, once the truth is in, when a company has reported or a month has settled; for a rule, a test or a document, as soon as it is sealed, with the document’s SHA-256.</span></li>
         <li><b>verify.py</b><span>The checker, written from the specification alone, without reading the code that seals.</span></li>
       </ul>
       <p style="margin-top:24px">It all lives in one public repository, <a class="text-link" href="https://github.com/ChrisMouts/losenergy-register">ChrisMouts/losenergy-register</a>, with the format in <span class="mono">SEALING_FORMAT.md</span>.</p>
@@ -113,7 +113,8 @@ python3 verify.py --tamper-test</code>
       <h2 id="history-title">History</h2>
     </div></div>
     <div class="content">
-      <p>The register started on 11 December 2026, with 28 entries. Ledger rows kept since 13 November 2026 entered it that day, each labelled as first independently timestamped on 11 December 2026; their earlier dates are our own claim.</p>
+      <p>The register started on 11 December 2026, with 28 entries: five documents, among them the claim rule for the full-year calls and the weather model’s 2025 test, and the 23 estimates for the first nine months of 2026 that our private ledger had recorded between 4 and 9 November. Each of those 23 is labelled as first independently timestamped on 11 December 2026; its earlier time is our own claim.</p>
+      <p>The repository’s commits before 12 December 2026 hold only the checker and a fictitious example register. From that day the register is copied in from the sealing step every morning.</p>
     </div>
   </section>
 </main>

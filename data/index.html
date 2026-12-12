@@ -56,23 +56,40 @@
   <section class="sec wrap" id="farms" aria-labelledby="farms-title">
     <div class="rail"><div class="rail-in">
       <h2 id="farms-title">The wind farm record</h2>
-      <p>What we hold for each of the 146 wind farms in Great Britain whose output is published half-hourly, where it comes from, and what it cannot see.</p>
+      <p>What we hold for the 146 wind farms in Great Britain whose output is published half-hourly, where it comes from, and what it cannot see.</p>
     </div></div>
     <div class="content">
       <ul class="sources">
         <li><b>Metered output</b><span>Each farm’s Balancing Mechanism unit, every half hour, from Elexon’s settlement data. It arrives within about a week and is revised by later settlement runs; every version is kept, and each figure says which one it uses.</span></li>
         <li><b>Curtailment</b><span>The accepted bid volumes by which each farm was turned down in the Balancing Mechanism, and the payments for them, which Elexon publishes within a day. Turn-ups are kept apart, not netted. Our 2023 payments matched the Renewable Energy Foundation’s published figures to within 0.1% for the twelve farms we compared.</span></li>
         <li><b>Outages</b><span>What each farm declared under REMIT.</span></li>
-        <li><b>Owners</b><span>Who holds each farm and at what share, from owners’ reports and the official registers, versioned by date.</span></li>
-        <li><b>Expected output</b><span>From ERA5 winds at 100&nbsp;m over each farm. Being built, and tested on 2025 and 2026 against pass marks written before the tests run.</span></li>
+        <li><b>Owners</b><span>Who holds each farm and at what share, from owners’ reports and the official registers, versioned by date. Today for the farms of the four companies on the record with large British fleets.</span></li>
+        <li><b>Expected output</b><span>From ERA5 winds at 100&nbsp;m over each farm, fitted on 2022 to 2024. So far for fifteen pilot farms, where it passed a sealed test on 2025, <a href="#weather-test">below</a>.</span></li>
       </ul>
-      <div class="part" style="margin-top:40px">
+      <div class="part" id="weather-test" style="margin-top:40px">
+        <h3>Expected output, tested on 2025</h3>
+        <p>The weather model was fitted on 2022 to 2024 and tested on 2025, at fifteen pilot farms. Its three pass marks were sealed, with independent timestamps, on the morning of 11 December 2026, before it was scored, and the result was sealed the next morning. It passed all three.</p>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="The 2025 test of expected output">
+          <table class="ledger cards">
+            <thead><tr><th scope="col">Measure</th><th scope="col" class="r">Pass mark</th><th scope="col" class="r">2025</th></tr></thead>
+            <tbody>
+              <tr><td class="lead-cell">Median monthly error, over all farm-months scored</td><td data-label="Pass mark" class="r num nowrap">6.0% or less</td><td data-label="2025" class="r num nowrap"><span class="ours">3.9%</span></td></tr>
+              <tr><td class="lead-cell">Farm-months in which it beats an estimate that knows no weather</td><td data-label="Pass mark" class="r num nowrap">75% or more</td><td data-label="2025" class="r num nowrap"><span class="ours">82.7%</span></td></tr>
+              <tr><td class="lead-cell">Half-hourly error, averaged over the farms</td><td data-label="Pass mark" class="r num nowrap">10% of capacity or less</td><td data-label="2025" class="r num nowrap"><span class="ours">8.5%</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="fine" style="margin-top:16px">179 farm-months were scored, each with at least a week of usable half-hours: every unit metered, no outage declared, no negative price, nothing missing. A month’s error compares expected output with what the farm would have made had it not been turned down or up. The estimate that knows no weather, each farm’s average for that calendar month in 2022 to 2024, had a median monthly error of 19.2%.</p>
+        <p class="fine">Written into the test before it ran: the pass marks were set after the model’s 2024 validation, which gave 4.8%, 86% and 8.6%, and 2025 metering had been read before, as company totals only. The test and its result are entries 2 and 29 in our register.</p>
+        <p class="fine">What it changes: a gap between expected and metered output is reported only where it is larger than three times the farm’s typical monthly error in 2025. At three of the fifteen farms the model’s error was too large to tell weather from other causes, so for them we report measured figures only.</p>
+      </div>
+      <div class="part">
         <h3>What it cannot see</h3>
         <p>Turn-downs arranged outside the Balancing Mechanism, such as trades ahead of delivery and distribution-network limits on embedded farms, so curtailment is a floor. Smaller embedded farms without a Balancing Mechanism unit are not in the half-hourly data, so for each portfolio we state how much of it we see directly.</p>
       </div>
       <div class="part">
         <h3>What is published</h3>
-        <p>Counts and method only. Results for single farms and owners go to clients under licence, after a legal review.</p>
+        <p>Counts, method and test results across farms only. Results for single farms and owners go to clients under licence, after a legal review.</p>
       </div>
     </div>
   </section>
@@ -458,7 +475,7 @@
         <li><b>Department for Energy Security and Net Zero</b><span>British installed capacity</span><em>Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</em></li>
         <li><b>Bundesnetzagentur, Marktstammdatenregister</b><span>Germany’s register of every power plant: capacity, commissioning date and place, used to check each company’s German fleet</span><em>Data licence Germany, attribution, version 2.0 (<a href="https://www.govdata.de/dl-de/by-2-0">dl-de/by-2-0</a>).</em></li>
         <li><b>National capacity statistics</b><span>Installed capacity for Spain, Portugal, Ireland, Sweden and Belgium, from grid operators and industry bodies, including Red Eléctrica and REN</span></li>
-        <li><b>Copernicus Climate Change Service, ERA5</b><span>Hourly winds at 100&nbsp;m, for each farm’s expected output, which is being built</span><em>Contains modified Copernicus Climate Change Service information, 2026.</em></li>
+        <li><b>Copernicus Climate Change Service, ERA5</b><span>Hourly winds at 100&nbsp;m, for each farm’s expected output</span><em>Contains modified Copernicus Climate Change Service information 2026. ERA5 reanalysis © ECMWF, retrieved via the Copernicus Climate Data Store, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a>.</em></li>
         <li><b>Company reports</b><span>Fleets, stakes and reported production, from annual and interim reports</span></li>
       </ul>
       <p style="margin-top:24px">Plant-level data from Ireland’s market operator and Denmark’s energy agency is used under their own terms and shown here only as counts. The licence terms of every source are recorded with each vintage and are available on request.</p>

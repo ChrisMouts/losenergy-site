@@ -6,10 +6,12 @@ The LosEnergy website: two static pages, served by GitHub Pages at https://losen
 
 | File | What it is |
 | --- | --- |
-| `index.html` | The home page: the hero, Britain’s wind farm record, who it is for, how it works, where it stands, the record timeline, the map of how closely we see each country, the team, contact |
+| `index.html` | The home page: the hero, Britain’s wind farm record, what the farms metered this year with the four-day replay map, who it is for, how it works, where it stands, the record timeline, the map of how closely we see each country, the team, contact |
 | `data/index.html` | The data page, at `/data/`: the wind farm record and what it cannot see, every registration, the receipts, the method, coverage by country and by company, the delivery schema, the sources |
 | `assets/site.css` | The styles both pages share |
 | `assets/site.js` | The record timeline's and the map's interaction and reveal, the steps' drawing, the counting numbers, the receipt animation. The pages read fine without it |
+| `assets/wind.js` | The wind section: the month chart’s tooltips, Scotland’s bars and the four-day replay map. The section reads fine without it |
+| `assets/wind.json` | The replay’s data: the fleet and groups of at least three farms, written by `tools/wind/` |
 | `assets/fonts/` | Archivo and Martian Mono, served from this site so no visitor data goes to a font CDN. Both under the SIL Open Font License (the `OFL-*.txt` files) |
 | `404.html` | The page GitHub Pages shows for an address that does not exist |
 | `favicon.svg`, `og.png` | The browser-tab icon and the image shown when the link is shared. `og.png` is drawn from `tools/og/og.html`: edit it and run `node tools/og/render.js` (needs Playwright) |
@@ -20,6 +22,8 @@ The LosEnergy website: two static pages, served by GitHub Pages at https://losen
 No build step and no cookies. One third-party request: Cloudflare Web Analytics, which counts visits without cookies (the snippet at the end of each page).
 
 The map's country shapes are from Natural Earth (public domain). The map is static SVG written by `tools/map/` (see its README); run it again when what we read in a country changes.
+
+The wind section, its numbers, its month chart and its replay map, is written by `tools/wind/` (see its README) from group-level figures that our private record writes; run it each month.
 
 ## Preview on your own computer
 
@@ -39,10 +43,12 @@ When a report is scored, update:
 2. `index.html`, the hero's "Calls on the public record" line, when the count of scored, sealed and to-seal calls changes.
 3. `data/index.html`, "The record": the registration table (add the value of the estimate that was sealed), its "As of" date, and the seal-by calendar when a company announces its date.
 
+4. Each month, `tools/wind/`: the year's numbers, the month chart and the replay all come from `tools/wind/groups.json`. The hero's capacity line and the one under "Britain's wind farms, one by one" come from its `fleet.mw`.
+
 Never put a sealed estimate's number on the site before the company has reported.
 
 When what we read in a country changes (a new country read plant by plant, a new farm count), update `tools/map/coverage.json`, run the map tool, and update the matching lines on the data page ("Country by country", "Company by company") and step 3 of "How it works".
 
 ## What the site shows, and what it never shows
 
-The site shows counts and totals: how many farms we read in a country, how often, what it feeds. It never shows single plants, their owners, or any person's name, and never data whose licence does not allow it to be shown. Plant-level data from Ireland's market operator and Denmark's energy agency is named only as counts until their terms are settled.
+The site shows counts and totals: how many farms we read in a country, how often, what it feeds, and totals over the whole British fleet or over groups of at least three farms in which no farm is more than 60% of the group's capacity or output. It never shows single plants, their owners, or any person's name, and never data whose licence does not allow it to be shown. Plant-level data from Ireland's market operator and Denmark's energy agency is named only as counts until their terms are settled.

@@ -98,15 +98,16 @@
     });
     Array.prototype.forEach.call(nums, function (el) {
       var target = Number(el.getAttribute("data-count")), suffix = el.getAttribute("data-suffix") || "";
+      var dec = Number(el.getAttribute("data-dec") || 0);
       var final = el.textContent;
       el.setAttribute("aria-label", final);
-      el.textContent = "0" + suffix;
+      el.textContent = (dec ? (0).toFixed(dec) : "0") + suffix;
       onceVisible(el, 0.6, function () {
         var start = null, dur = 1100;
         var step = function (ts) {
           if (start === null) start = ts;
           var p = Math.min(1, (ts - start) / dur), e = 1 - Math.pow(1 - p, 3);
-          el.textContent = fmt(Math.round(target * e)) + suffix;
+          el.textContent = (dec ? (target * e).toFixed(dec) : fmt(Math.round(target * e))) + suffix;
           if (p < 1) requestAnimationFrame(step); else el.textContent = final;
         };
         requestAnimationFrame(step);

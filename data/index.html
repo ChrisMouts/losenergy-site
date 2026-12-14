@@ -62,9 +62,9 @@
       <ul class="sources">
         <li><b>Metered output</b><span>Each farm’s Balancing Mechanism unit, every half hour, from Elexon’s settlement data. It arrives within about a week and is revised by later settlement runs; every version is kept, and each figure says which one it uses.</span></li>
         <li><b>Curtailment</b><span>The accepted bid volumes by which each farm was turned down in the Balancing Mechanism, and the payments for them, which Elexon publishes within a day. Turn-ups are kept apart, not netted. Our 2023 payments matched the Renewable Energy Foundation’s published figures to within 0.1% for the twelve farms we compared.</span></li>
-        <li><b>Outages</b><span>What each farm’s operator declared under REMIT, as Elexon publishes it. One large operator’s notices have been missing from Elexon’s data since mid-2025; reading its own notice page is next.</span></li>
+        <li><b>Outages</b><span>What each farm’s operator declared under REMIT, as Elexon publishes it. One large operator’s notices have been missing from Elexon’s data since mid-2025; we read them from the notices it publishes on Nord Pool, and set aside the ones it withdrew.</span></li>
         <li><b>Owners</b><span>Who holds each farm and at what share, from owners’ reports and the official registers, versioned by date. Today for the farms of the four companies on the record with large British fleets.</span></li>
-        <li><b>Expected output</b><span>From ERA5 winds at 100&nbsp;m over each farm, fitted on 2022 to 2024. So far for fifteen pilot farms, where it passed a sealed test on 2025, <a href="#weather-test">below</a>.</span></li>
+        <li><b>Expected output</b><span>From ERA5 winds at 100&nbsp;m over each farm, fitted on 2022 to 2024: now for 120 farms, and used for the 80 whose mean monthly error stayed within ±10% in both 2024 and 2025. At the fifteen pilot farms it passed a sealed test on 2025, <a href="#weather-test">below</a>; the test at every farm is sealed before it runs.</span></li>
       </ul>
       <div class="part" id="weather-test" style="margin-top:40px">
         <h3>Expected output, tested on 2025</h3>
@@ -89,7 +89,7 @@
       </div>
       <div class="part">
         <h3>What is published</h3>
-        <p>Counts, method and test results across farms only. Results for single farms and owners go to analysts and clients privately, under a short evaluation licence; a public page with them waits for a legal review.</p>
+        <p>Counts, totals over the whole fleet and over groups of at least three farms, method, and test results across farms. On the home page’s map no farm is more than 60% of its group’s capacity or output. Results for single farms and owners go to analysts and clients privately, under a short evaluation licence; a public page with them waits for a legal review.</p>
       </div>
     </div>
   </section>
@@ -471,8 +471,9 @@
       <ul class="sources">
         <li><b>ENTSO-E Transparency Platform</b><span>Actual generation and installed capacity by bidding zone and production type</span><em>Source: ENTSO-E Transparency Platform.</em></li>
         <li><b>Elexon BMRS</b><span>Metered output of British wind farms from settlement data, Balancing Mechanism acceptances and their payments, and outages declared under REMIT</span><em>Contains BSC information licensed under the <a href="https://www.elexon.co.uk/bsc/data/open-data-requests/bsc-open-data-licence/">BSC Open Data Licence</a>.</em></li>
+        <li><b>Nord Pool, Urgent Market Messages</b><span>Outages declared under REMIT by one large British operator whose notices Elexon has not carried since mid-2025</span></li>
         <li><b>National Energy System Operator</b><span>British embedded wind and solar generation</span><em>Supported by National Energy SO Open Data</em></li>
-        <li><b>Department for Energy Security and Net Zero</b><span>British installed capacity</span><em>Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</em></li>
+        <li><b>Department for Energy Security and Net Zero</b><span>British installed capacity, and the Renewable Energy Planning Database for each farm’s place and capacity</span><em>Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</em></li>
         <li><b>Bundesnetzagentur, Marktstammdatenregister</b><span>Germany’s register of every power plant: capacity, commissioning date and place, used to check each company’s German fleet</span><em>Data licence Germany, attribution, version 2.0 (<a href="https://www.govdata.de/dl-de/by-2-0">dl-de/by-2-0</a>).</em></li>
         <li><b>National capacity statistics</b><span>Installed capacity for Spain, Portugal, Ireland, Sweden and Belgium, from grid operators and industry bodies, including Red Eléctrica and REN</span></li>
         <li><b>Copernicus Climate Change Service, ERA5</b><span>Hourly winds at 100&nbsp;m, for each farm’s expected output</span><em>Contains modified Copernicus Climate Change Service information 2026. ERA5 reanalysis © ECMWF, retrieved via the Copernicus Climate Data Store, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a>.</em></li>

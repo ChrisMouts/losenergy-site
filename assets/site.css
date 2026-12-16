@@ -766,3 +766,29 @@ a { color: inherit; }
 .wm-key { margin-top: 18px; }
 .wm-sum { margin: 18px 0 0; color: var(--ash); font-size: 0.875rem; line-height: 1.5; }
 .wm:not(.is-live) .wm-when, .wm:not(.is-live) .wm-read, .wm:not(.is-live) .wm-ctl, .wm:not(.is-live) .tl2-head, .wm:not(.is-live) .wm-key li:last-child { display: none; }
+
+/* ---- Home page: what the wind allowed (tools/weather/).
+   As in the wind section: jade = metered, ember = paid to turn down; bone = what the wind allowed, our estimate.
+   Sand never appears here: no company figure is on this chart. */
+.wa { margin-top: clamp(40px, 5vw, 64px); }
+.wa-svg { width: 100%; height: auto; overflow: visible; }
+.wa-grid { stroke: var(--rule); stroke-width: 1; }
+.wa-y, .wa-x { fill: var(--ash); font-family: var(--sans); font-size: 12px; }
+.wa-y { text-anchor: end; dominant-baseline: central; }
+.wa-x { text-anchor: middle; }
+.wa-d { fill: var(--text); font-family: var(--mono); font-stretch: 87.5%; font-size: 10.5px; text-anchor: middle; }
+.wa-met { fill: var(--jade-mark); }
+.wa-cur { fill: var(--ember); }
+.wa-exp { stroke: var(--bone); stroke-width: 2.5; stroke-linecap: round; }
+.wa-line { fill: none; stroke: var(--bone); stroke-width: 1; stroke-dasharray: 3 4; opacity: 0.35; }
+.wa-m:hover .wa-met, .wa-m:hover .wa-cur { filter: brightness(1.15); }
+@media (max-width: 639px) { .wa-y, .wa-x { font-size: 21px; } .wa-d { display: none; } }
+.key-line { display: inline-block; flex: none; width: 16px; height: 0; border-top: 2.5px solid var(--bone); }
+.wa-side .sc-row { row-gap: 0; }
+.wa-big { margin: 0; color: var(--bone); font-size: clamp(3rem, 6vw, 4.25rem); font-weight: 500; line-height: 1; letter-spacing: -0.02em; }
+.wa-cap { margin: 12px 0 24px; color: var(--text); font-size: 0.9375rem; line-height: 1.5; max-width: 38ch; }
+.wa-side .fig-note a { color: var(--bone); text-underline-offset: 4px; text-decoration-color: var(--rule-strong); }
+
+/* ---- Home page: who it is for, what each reader gets */
+.facts .get { margin-top: 14px; color: var(--text); font-size: 0.9375rem; line-height: 1.5; }
+.facts .get span { display: block; margin-bottom: 4px; color: var(--ash); font-size: 0.75rem; letter-spacing: 0.04em; text-transform: uppercase; }

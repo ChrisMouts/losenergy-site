@@ -36,7 +36,7 @@ The map draws a group at the capacity-weighted geometric median of its farms, ro
 
 ## When to run it
 
-Each month, when the record's period moves on, or to replay other days (`DAYS` in `groups.py`). Keep the hero's capacity line, and the one under "Britain's wind farms, one by one", in step with `fleet.mw` in `groups.json`.
+Each month, when the record's period moves on, or to replay other days (`DAYS` in `groups.py`). Keep the hero's capacity line in step with `fleet.mw` in `groups.json`.
 
 ## Sources
 

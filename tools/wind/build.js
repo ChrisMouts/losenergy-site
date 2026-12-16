@@ -239,9 +239,9 @@ const months = `
           <svg class="mc-svg" viewBox="0 0 ${CW} ${CH}" role="img" aria-label="Metered output and output paid to turn down by month, January to November 2026. Turn-downs were largest in ${MONTHS[mPeak]}, ${twh(M.curtailed_gwh[mPeak])} TWh, ${pct(M.curtailed_gwh[mPeak], M.curtailed_gwh[mPeak] + M.metered_gwh[mPeak])}% of what the farms could have metered that month.">${grid}${bars}${xl}</svg>
           <div class="mc-tip" hidden></div>
         </div>
-        <table class="sr-only"><caption>Metered and turned down, GWh</caption><thead><tr><th>Month</th><th>Metered</th><th>Paid to turn down</th><th>Of it in Scotland</th></tr></thead><tbody>
+        <div class="sr-only"><table><caption>Metered and turned down, GWh</caption><thead><tr><th>Month</th><th>Metered</th><th>Paid to turn down</th><th>Of it in Scotland</th></tr></thead><tbody>
           ${MONTHS.map((m, i) => `<tr><td>${m}</td><td>${fmt(Math.round(M.metered_gwh[i]))}</td><td>${fmt(Math.round(M.curtailed_gwh[i]))}</td><td>${fmt(Math.round(M.scotland_curtailed_gwh[i]))}</td></tr>`).join("")}
-        </tbody></table>
+        </tbody></table></div>
         <script type="application/json" id="months-data">${JSON.stringify({ names: MONTHS, met: M.metered_gwh, cur: M.curtailed_gwh, scot: M.scotland_curtailed_gwh })}</script>
       </figure>`;
 

@@ -64,11 +64,11 @@
         <li><b>Curtailment</b><span>The accepted bid volumes by which each farm was turned down in the Balancing Mechanism, and the payments for them, which Elexon publishes within a day. Turn-ups are kept apart, not netted. Our 2023 payments matched the Renewable Energy Foundation’s published figures to within 0.1% for the twelve farms we compared.</span></li>
         <li><b>Outages</b><span>What each farm’s operator declared under REMIT, as Elexon publishes it. One large operator’s notices have been missing from Elexon’s data since mid-2025; we read them from the notices it publishes on Nord Pool, and set aside the ones it withdrew.</span></li>
         <li><b>Owners</b><span>Who holds each farm and at what share, from owners’ reports and the official registers, versioned by date. Today for the farms of the four companies on the record with large British fleets.</span></li>
-        <li><b>Expected output</b><span>From ERA5 winds at 100&nbsp;m over each farm, fitted on 2022 to 2024: now for 120 farms, and used for the 80 whose mean monthly error stayed within ±10% in both 2024 and 2025. At the fifteen pilot farms it passed a sealed test on 2025, <a href="#weather-test">below</a>; the test at every farm is sealed before it runs.</span></li>
+        <li><b>Expected output</b><span>From ERA5 winds at 100&nbsp;m over each farm. Weather model v1, fitted on 2022 to 2025 and frozen on 16 December 2026, has a curve for 128 farms and shows its figures at the 68 whose error stays within ±10% with each year left out, <a href="#weather-v1">below</a>. The first model passed a sealed test on 2025 at fifteen pilot farms, <a href="#weather-test">below</a>. Every test is sealed before it runs.</span></li>
       </ul>
       <div class="part" id="weather-test" style="margin-top:40px">
-        <h3>Expected output, tested on 2025</h3>
-        <p>The weather model was fitted on 2022 to 2024 and tested on 2025, at fifteen pilot farms. Its three pass marks were sealed, with independent timestamps, on the morning of 11 December 2026, before it was scored, and the result was sealed the next morning. It passed all three.</p>
+        <h3>The first weather model, tested on 2025</h3>
+        <p>The first weather model, v0, was fitted on 2022 to 2024 and tested on 2025, at fifteen pilot farms. Its three pass marks were sealed, with independent timestamps, on the morning of 11 December 2026, before it was scored, and the result was sealed the next morning. It passed all three.</p>
         <div class="table-scroll" tabindex="0" role="region" aria-label="The 2025 test of expected output">
           <table class="ledger cards">
             <thead><tr><th scope="col">Measure</th><th scope="col" class="r">Pass mark</th><th scope="col" class="r">2025</th></tr></thead>
@@ -82,6 +82,24 @@
         <p class="fine" style="margin-top:16px">179 farm-months were scored, each with at least a week of usable half-hours: every unit metered, no outage declared, no negative price, nothing missing. A month’s error compares expected output with what the farm would have made had it not been turned down or up. The estimate that knows no weather, each farm’s average for that calendar month in 2022 to 2024, had a median monthly error of 19.2%.</p>
         <p class="fine">Written into the test before it ran: the pass marks were set after the model’s 2024 validation, which gave 4.8%, 86% and 8.6%, and 2025 metering had been read before, as company totals only. The test and its result are entries 2 and 29 in our register.</p>
         <p class="fine">What it changes: a gap between expected and metered output is reported only where it is larger than three times the farm’s typical monthly error in 2025. At three of the fifteen farms the model’s error was too large to tell weather from other causes, so for them we report measured figures only.</p>
+      </div>
+      <div class="part" id="weather-v1" style="margin-top:40px">
+        <h3>Weather model v1, frozen before 2026 was scored</h3>
+        <p>Weather model v1 adds five rules to the first: the units in service, standing outage notices, export caps, a factor for the stability of the air and the season, and, for Dogger Bank, far from shore, the wind at the array itself. Its pass marks were sealed on 15 December 2026 and the model was frozen and sealed the next morning (register entries 53, 60 and 61), before any figure for 2026 was computed. It has a curve for 128 farms and shows its figures at the 68, 14.4&nbsp;GW, whose mean monthly error stays within ±10% with each year left out. A gap from expected output is shown only beyond three times the farm’s typical monthly error.</p>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Weather model v1 against its five marks">
+          <table class="ledger cards">
+            <thead><tr><th scope="col">Mark</th><th scope="col" class="r">Needed</th><th scope="col" class="r">2022 to 2025, each year left out</th><th scope="col" class="r">January to November 2026, a preview</th></tr></thead>
+            <tbody>
+              <tr><td class="lead-cell">Median monthly error, over all farm-months</td><td data-label="Needed" class="r num nowrap">6.0% or less</td><td data-label="2022 to 2025" class="r num nowrap">6.7%</td><td data-label="2026" class="r num nowrap">6.6%</td></tr>
+              <tr><td class="lead-cell">Farm-months in which it beats an estimate that knows no weather</td><td data-label="Needed" class="r num nowrap">75% or more</td><td data-label="2022 to 2025" class="r num nowrap"><span class="ours">80.5%</span></td><td data-label="2026" class="r num nowrap"><span class="ours">77.2%</span></td></tr>
+              <tr><td class="lead-cell">Half-hourly error, averaged over the farms</td><td data-label="Needed" class="r num nowrap">10% of capacity or less</td><td data-label="2022 to 2025" class="r num nowrap"><span class="ours">9.0%</span></td><td data-label="2026" class="r num nowrap"><span class="ours">9.6%</span></td></tr>
+              <tr><td class="lead-cell">Embedded farms: error below the first model’s</td><td data-label="Needed" class="r num nowrap">below it</td><td data-label="2022 to 2025" class="r num nowrap"><span class="ours">8.1%</span> against 8.9%</td><td data-label="2026" class="r num nowrap"><span class="ours">8.0%</span> against 8.6%</td></tr>
+              <tr><td class="lead-cell">Onshore farms: error below the first model’s</td><td data-label="Needed" class="r num nowrap">below it</td><td data-label="2022 to 2025" class="r num nowrap"><span class="ours">7.8%</span> against 8.2%</td><td data-label="2026" class="r num nowrap"><span class="ours">7.1%</span> against 7.7%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="fine" style="margin-top:16px">Four of the five marks are met in both periods. The first is missed by under a point, because onshore farms are harder to read than offshore ones: 7.7% and 7.1% onshore, 4.3% and 5.0% offshore. The backtest of 2022 to 2025 was sealed before any 2026 figure existed (entry 64); the 2026 figures are a preview, sealed on 17 December 2026. v1’s check is scored on the record of 15 February 2027, and its test on January to June 2027, against these marks.</p>
+        <p class="fine">At the ten pilot farms where both models were shown, v1 replaced the first model by a rule sealed before 2026 was compared (entry 66): on January to November 2026 its median monthly error there was 4.2% against 4.9%, and lower at seven of the ten. Across the 128 farms, the farms made within 0.3% of what v1 expected over the eleven months, counting the output they were paid to turn down: the chart is on the <a href="../#wind">home page</a>.</p>
       </div>
       <div class="part">
         <h3>What it cannot see</h3>

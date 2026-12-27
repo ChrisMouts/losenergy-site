@@ -46,7 +46,7 @@ When a report is scored, update:
 
 4. Each month, `tools/wind/`: the year's numbers, the month chart and the replay all come from `tools/wind/groups.json`. The hero's capacity line comes from its `fleet.mw`.
 
-5. `tools/weather/`, when the record seals new figures for weather model v1 (its check, scored on 15 February 2027, then its test): `python3 tools/weather/build.py --preview <the sealed file>`, then update the side panel's dates if they have passed, and the data page's "Weather model v1" table.
+5. `tools/weather/`, when the record seals new figures for weather model v1 (its check, scored on 15 February 2027, then its test): `python3 tools/weather/build.py --preview <the sealed file> --leave-out "<the farms read from Nord Pool>"` (the script says why; `none` once Nord Pool has agreed in writing), then update the side panel's dates if they have passed, and the data page's "Weather model v1" table.
 
 Never put a sealed estimate's number on the site before the company has reported.
 

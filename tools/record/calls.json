@@ -83,7 +83,8 @@
     {
      "company": "Ørsted",
      "short": "Ørsted",
-     "deadline": "2027-02-04"
+     "deadline": "2027-02-04",
+     "announced": "2027-02-05"
     },
     {
      "company": "Solaria",
@@ -93,8 +94,8 @@
     {
      "company": "PNE AG",
      "short": "PNE",
-     "deadline": "2027-03-24",
-     "announced": true
+     "deadline": "2027-03-23",
+     "announced": "2027-03-24"
     },
     {
      "company": "Energiekontor",

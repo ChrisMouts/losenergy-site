@@ -5,6 +5,8 @@
 
 The timeline sits between <!-- record:start --> and <!-- record:end --> in index.html. When a company
 reports, change its call in calls.json to "status": "scored" with the figures, move "as_of", and run this.
+When a company announces its date, put it in "announced" and the day before it in "deadline": an estimate
+sealed on the day of the report does not count.
 No third-party packages.
 """
 import json
@@ -100,7 +102,8 @@ for g in cfg["groups"]:
                 "kind": "to_seal", "title": f'{c["company"]}, full year 2026',
                 "sub": f'Sealed from {day(g["seal_from"], True)}, when the year closes; by {day(c["deadline"], True)} '
                        "at the latest.",
-                "body": ("PNE has announced its date." if c.get("announced") else
+                "body": (f'It reports on {day(c["announced"], True)}, the date it has announced: we seal by the day '
+                         "before." if c.get("announced") else
                          "The company has not announced its date: we set the deadline early, from its past "
                          "release dates.")})
         rows.append(f'<li><button type="button" class="tl-row s-{st.replace("_", "-")}" data-call="{i}" '

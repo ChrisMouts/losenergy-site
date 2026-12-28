@@ -68,7 +68,12 @@
     {
      "company": "Greencoat UK Wind",
      "short": "Greencoat UK Wind",
-     "deadline": "2027-01-28"
+     "deadline": "2027-01-26"
+    },
+    {
+     "company": "RWE",
+     "short": "RWE",
+     "deadline": "2027-01-26"
     },
     {
      "company": "TRIG",
@@ -76,14 +81,10 @@
      "deadline": "2027-02-02"
     },
     {
-     "company": "RWE",
-     "short": "RWE",
-     "deadline": "2027-02-03"
-    },
-    {
      "company": "Ørsted",
      "short": "Ørsted",
-     "deadline": "2027-02-04"
+     "deadline": "2027-02-04",
+     "announced": "2027-02-05"
     },
     {
      "company": "Solaria",
@@ -93,8 +94,8 @@
     {
      "company": "PNE AG",
      "short": "PNE",
-     "deadline": "2027-03-24",
-     "announced": true
+     "deadline": "2027-03-23",
+     "announced": "2027-03-24"
     },
     {
      "company": "Energiekontor",

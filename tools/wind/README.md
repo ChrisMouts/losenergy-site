@@ -1,6 +1,6 @@
 # The wind section
 
-The home page's section "What the farms metered this year, and what they were paid not to" (the year's numbers, the month-by-month chart, Scotland's part and the four-day replay map) is written by this tool. A visitor's browser loads `assets/wind.js` and `assets/wind.json`, never anything from here.
+The home page's section "Britain’s wind farms in 2026" (the year's numbers, the month-by-month chart, Scotland's part and the four-day replay map) is written by this tool. A visitor's browser loads `assets/wind.js` and `assets/wind.json`, never anything from here.
 
 ## The rule that keeps single farms out
 

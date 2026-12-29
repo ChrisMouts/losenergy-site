@@ -1,6 +1,6 @@
 # The home page map
 
-`index.html`'s map, "How closely we see each country", is static SVG written by this tool. A visitor's browser loads nothing from here.
+`forecasts/index.html`'s map, "How closely we see each country", is static SVG written by this tool. A visitor's browser loads nothing from here.
 
 Each country gets a dot grid as fine as the data we read there (`coverage.json`, `k`):
 
@@ -17,7 +17,7 @@ Each country gets a dot grid as fine as the data we read there (`coverage.json`,
 cd tools/map
 npm install
 node gen_map.js      # writes map.svg.html
-python3 inject.py    # puts it and coverage.json into ../../index.html
+python3 inject.py    # puts it and coverage.json into ../../forecasts/index.html
 ```
 
 Then look at the page (`python3 -m http.server 8000` from the site folder) before committing.

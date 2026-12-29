@@ -1,9 +1,9 @@
-"""Writes the home page's record timeline ("Sealed before they report") from calls.json.
+"""Writes the forecasts page's record timeline ("Sealed before they report") from calls.json.
 
-    python3 tools/record/build_timeline.py            # ../../index.html
-    python3 tools/record/build_timeline.py path/to/index.html
+    python3 tools/record/build_timeline.py            # ../../forecasts/index.html
+    python3 tools/record/build_timeline.py path/to/forecasts/index.html
 
-The timeline sits between <!-- record:start --> and <!-- record:end --> in index.html. When a company
+The timeline sits between <!-- record:start --> and <!-- record:end --> in forecasts/index.html. When a company
 reports, change its call in calls.json to "status": "scored" with the figures, move "as_of", and run this.
 When a company announces its date, put it in "announced" and the day before it in "deadline": an estimate
 sealed on the day of the report does not count.
@@ -16,7 +16,7 @@ from html import escape
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-site = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE.parent.parent / "index.html"
+site = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE.parent.parent / "forecasts" / "index.html"
 cfg = json.loads((HERE / "calls.json").read_text(encoding="utf-8"))
 
 D0, D1 = date.fromisoformat(cfg["from"]), date.fromisoformat(cfg["to"])

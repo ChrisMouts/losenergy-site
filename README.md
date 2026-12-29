@@ -1,15 +1,18 @@
 # losenergy.eu
 
-The LosEnergy website: two static pages, served by GitHub Pages at https://losenergy.eu.
+The LosEnergy website: five static pages, served by GitHub Pages at https://losenergy.eu. The wind farms come first; the company forecasts have a page of their own.
 
 ## What is here
 
 | File | What it is |
 | --- | --- |
-| `index.html` | The home page, in this order: the hero, the sealed record (the timeline and the latest result), Britain’s wind farms this year with the four-day replay map, what the wind allowed, how it works, who it is for, the map of how closely we see each country, the team, contact |
-| `data/index.html` | The data page, at `/data/`: the wind farm record and what it cannot see, every registration, the receipts, the method, coverage by country and by company, the delivery schema, the sources |
-| `assets/site.css` | The styles both pages share |
-| `assets/site.js` | The record timeline's and the map's interaction and reveal, the steps' drawing, the counting numbers, the receipt animation. The pages read fine without it |
+| `index.html` | The home page, in this order: the hero, what the monthly file holds, Britain’s wind farms in 2026 with the four-day replay map, what the wind allowed, how it works, who it is for, the team, contact |
+| `data/index.html` | The data page, at `/data/`: what we hold for each wind farm and what we cannot see, the monthly file column by column, the weather model and its tests, the sources, and a pointer to the company forecasts |
+| `forecasts/index.html` | The company forecasts, at `/forecasts/`: the timeline, every registration, how a call is scored, the receipts, the method, the map of how closely we see each country, coverage by country and by company, the files, the sources |
+| `register/index.html` | How to check the public register, at `/register/` |
+| `privacy/index.html` | What we keep about people, at `/privacy/` |
+| `assets/site.css` | The styles every page shares |
+| `assets/site.js` | The farm’s month on the home page, the steps’ drawing, the counting numbers, and on the forecasts page the timeline, the map and the receipt. The pages read fine without it |
 | `assets/wind.js` | The wind section: the month chart’s tooltips, Scotland’s bars and the four-day replay map. The section reads fine without it |
 | `tools/weather/` | The section “What the wind allowed”: weather model v1’s expected output against what the farms made, month by month, as fleet totals, from the record’s sealed preview (`build.py`, which writes `months.json` beside it) |
 | `assets/wind.json` | The replay’s data: the fleet and groups of at least three farms, written by `tools/wind/` |
@@ -37,21 +40,23 @@ python3 -m http.server 8000
 
 ## Keeping it true
 
-Every number on the site comes from the ledger or a company's own report.
-When a report is scored, update:
+Every number on the site comes from our private record, a sealed file or a company's own report.
 
-1. `tools/record/calls.json`: set the call's `"status": "scored"` with its figures (ours, theirs, the error and the two baselines), move `"as_of"`, and run `python3 tools/record/build_timeline.py`. It rewrites the timeline between `<!-- record:start -->` and `<!-- record:end -->` in `index.html`; the newest scored call is the one shown first.
-2. `index.html`, the hero's "Median error, calls scored so far" line, when a call is scored: the median of every scored call's error, and how many beat the seasonal normal.
-3. `data/index.html`, "The record": the registration table (add the value of the estimate that was sealed), its "As of" date, and the seal-by calendar when a company announces its date.
+Each month:
 
-4. Each month, `tools/wind/`: the year's numbers, the month chart and the replay all come from `tools/wind/groups.json`. The hero's capacity line comes from its `fleet.mw`.
+1. `tools/wind/`: the year's numbers, the month chart and the replay all come from `tools/wind/groups.json`. The hero's capacity line comes from its `fleet.mw`.
+2. `tools/weather/`, when the record seals new figures for weather model v1 (its check, scored on 15 February 2027, then its test): `python3 tools/weather/build.py --preview <the sealed file> --leave-out "<the farms read from Nord Pool>"` (the script says why; `none` once Nord Pool has agreed in writing), then update the side panel's dates if they have passed, and the data page's "Weather model v1" table.
+3. `data/index.html`, "The file": its columns are the monthly workbook's. When the workbook gains or loses one, change it here too.
 
-5. `tools/weather/`, when the record seals new figures for weather model v1 (its check, scored on 15 February 2027, then its test): `python3 tools/weather/build.py --preview <the sealed file> --leave-out "<the farms read from Nord Pool>"` (the script says why; `none` once Nord Pool has agreed in writing), then update the side panel's dates if they have passed, and the data page's "Weather model v1" table.
+When a company estimate is scored, on `forecasts/index.html`:
+
+1. `tools/record/calls.json`: set the call's `"status": "scored"` with its figures (ours, theirs, the error and the two baselines), move `"as_of"`, and run `python3 tools/record/build_timeline.py`. It rewrites the timeline between `<!-- record:start -->` and `<!-- record:end -->`; the newest scored call is the one shown first.
+2. "Every registration": the table (add the value of the estimate that was sealed), its "As of" date, and the seal-by calendar when a company announces its date.
 
 Never put a sealed estimate's number on the site before the company has reported.
 
-When what we read in a country changes (a new country read plant by plant, a new farm count), update `tools/map/coverage.json`, run the map tool, and update the matching lines on the data page ("Country by country", "Company by company") and step 3 of "How it works".
+When what we read in a country changes (a new country read plant by plant, a new farm count), update `tools/map/coverage.json`, run the map tool, and update the matching lines on the forecasts page ("Country by country", "Companies on the public record") and step 3 of its method.
 
 ## What the site shows, and what it never shows
 
-The site shows counts and totals: how many farms we read in a country, how often, what it feeds, totals over the whole British fleet, weather model v1's totals over every farm with a weather curve or over groups of at least three farms in which no farm is more than 60% of the group's capacity or output. It never shows single plants, their owners, or any person's name, and never data whose licence does not allow it to be shown. Plant-level data from Ireland's market operator and Denmark's energy agency is named only as counts until their terms are settled.
+The site shows counts and totals: how many farms we read in a country, how often, what it feeds, totals over the whole British fleet, weather model v1's totals over every farm with a weather curve or over groups of at least three farms in which no farm is more than 60% of the group's capacity or output. It never shows a single plant's output, its owners' figures, or the name of a person who owns one, and never data whose licence does not allow it to be shown. Plant-level data from Ireland's market operator and Denmark's energy agency is named only as counts until their terms are settled.

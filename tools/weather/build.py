@@ -114,7 +114,7 @@ def block(rows: list, left_out: int) -> str:
       </figure>
       <div class="sc wa-side">
         <p class="wa-big num">{pct(total(rows))}</p>
-        <p class="wa-cap">What the farms made, counting the output they were paid to turn down, against what the wind allowed, {first} to {last} 2026.</p>
+        <p class="wa-cap">What the farms made, counting the output they were paid to turn down, against what the wind allowed on the capacity they had available, {first} to {last} 2026.</p>
         <div class="sc-row"><span class="sc-l">Months within 2%</span><span class="sc-v num">{within2} of {len(rows)}</span></div>
         <div class="sc-row"><span class="sc-l">Farms in this chart</span><span class="sc-v num">{farms} of {farms + left_out}</span></div>
         <div class="sc-row"><span class="sc-l">Model frozen and sealed</span><span class="sc-v num">16 Dec 2026</span></div>

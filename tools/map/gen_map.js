@@ -2,7 +2,7 @@
 // Country shapes: Natural Earth 1:50m (public domain), via world-atlas.
 // Reads coverage.json (each country's class: 4 each farm through the day, 3 each farm monthly,
 // 2 each plant yearly, 1 the whole country daily). Writes map.svg.html next to this file;
-// inject.py puts it, and coverage.json, into ../../index.html.
+// inject.py puts it, and coverage.json, into ../../forecasts/index.html.
 const fs = require("fs");
 const pathMod = require("path");
 const here = f => pathMod.join(__dirname, f);

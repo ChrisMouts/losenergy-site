@@ -1,4 +1,4 @@
-/* LosEnergy site script, shared by both pages. Nothing here is needed to read the
+/* LosEnergy site script, shared by every page. Nothing here is needed to read the
    content: without it the map is still shaded and the receipts still show. */
 (function () {
   "use strict";
@@ -14,7 +14,7 @@
     io.observe(el);
   }
 
-  /* ---- Data page: a receipt's fingerprints settle once, when they come into view ---- */
+  /* ---- Company forecasts: a receipt's fingerprints settle once, when they come into view ---- */
   var seals = document.querySelectorAll("[data-seal]");
   if (seals.length && !reduce && canObserve) {
     var HEX = "0123456789abcdef";
@@ -41,7 +41,7 @@
     });
   }
 
-  /* ---- Home page: the record timeline ---- */
+  /* ---- Company forecasts: the record timeline ---- */
   (function () {
     var wrap = document.querySelector("[data-timeline]");
     var src = document.getElementById("record-data");
@@ -115,7 +115,27 @@
     });
   })();
 
-  /* ---- Home page: how closely we see each country ---- */
+  /* ---- Home page: old links to the record and the map lead to the page they moved to ---- */
+  (function () {
+    var moved = { "#record": "forecasts/#timeline", "#coverage": "forecasts/#countries" };
+    if (document.getElementById("file") && moved[location.hash]) location.replace(moved[location.hash]);
+  })();
+
+  /* ---- Home page: a farm's month fills in once ---- */
+  (function () {
+    var fig = document.querySelector(".fm[data-reveal]");
+    if (!fig || reduce || !canObserve) return;
+    fig.classList.add("pre");
+    window.addEventListener("beforeprint", function () { fig.classList.remove("pre"); });
+    onceVisible(fig, 0.4, function () {
+      requestAnimationFrame(function () {
+        fig.classList.remove("pre"); fig.classList.add("reveal");
+        setTimeout(function () { fig.classList.remove("reveal"); }, 2200);
+      });
+    });
+  })();
+
+  /* ---- Company forecasts: how closely we see each country ---- */
   var root = document.querySelector("[data-coverage]");
   var source = document.getElementById("coverage-data");
   if (!root || !source) return;
@@ -253,7 +273,7 @@
   panel.addEventListener("mouseleave", function () { if (!pinned) clear(); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && pinned) { pinned = null; restore(); } });
 
-  /* The one reveal on the home page: the countries come into focus, the finest last. */
+  /* The one reveal on the map: the countries come into focus, the finest last. */
   if (!reduce && canObserve) {
     mapBox.classList.add("pre");
     onceVisible(mapBox, 0.35, function () {

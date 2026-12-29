@@ -40,4 +40,4 @@ Each month, when the record's period moves on, or to replay other days (`DAYS` i
 
 ## Sources
 
-Metered output and turn-downs: Elexon's settlement data and Balancing Mechanism acceptances (BSC Open Data Licence). Farm places: the Department for Energy Security and Net Zero's Renewable Energy Planning Database (Open Government Licence v3.0); Dogger Bank A and B are placed at their array areas from public notices, since the database gives one point for the whole Dogger Bank zone. Country shapes: Natural Earth 1:10m (public domain), via `world-atlas`.
+Metered output and turn-downs: Elexon's settlement data and Balancing Mechanism acceptances (Licence to use BMRS open data, BSC Open Data Licence). Farm places: the Department for Energy Security and Net Zero's Renewable Energy Planning Database (Open Government Licence v3.0); Dogger Bank A and B are placed at their array areas from public notices, since the database gives one point for the whole Dogger Bank zone. Country shapes: Natural Earth 1:10m (public domain), via `world-atlas`.
